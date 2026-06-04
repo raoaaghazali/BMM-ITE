@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>audio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="CSS/normalizs.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="icon" href="imges/icon.png">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"> <img src="imges/logo.png" alt="AI Vision">
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="mainNav">
+
+                <ul id="ul-mobile">
+                    <li><a class="active" href="index.html"><i class="fa-solid fa-house-chimney"></i> الرئيسية</a></li>
+                    <li><a href="AI.html"><i class="fas fa-brain"></i> التعريف بال AI</a></li>
+                    <li><a href="work ai.html"><i class="fa-solid fa-gears"></i> آلية عملAI</a></li>
+                    <li><a href="images.html"><i class="fas fa-image"></i> الصور</a></li>
+                    <li><a href="audio.html"><i class="fas fa-headphones"></i> الصوت</a></li>
+                    <li><a href="video.html"><i class="fas fa-video"></i> فيديوهات</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-lightbulb"></i> أمثلة</a></li>
+                </ul>
+            </nav>
+            <div class="social">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+                <a href="#"><i class="fa-brands fa-discord"></i></a>
+
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+
+                <a href="#"><i class="fa-solid fa-microchip"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- start audio-section container -->
+    <section class="audio-section container">
+        <div class="audio-header">
+            <h2>هندسة ومعالجة الصوت بالـ AI</h2>
+            <p style=" color: white; margin-top: 20px; font-size: 18px;">تجربة حية لتقنيات عزل الضجيج وتحسين النقاء
+                الصوتي</p>
+        </div>
+
+        <div class="audio-grid">
+            <div class="audio-card original">
+                <div class="audio-tag" style="background-color: #ff4757 !important; ">Original (Noisy)</div>
+                <div class="audio-info">
+                    <i class="fas fa-wind"></i>
+                    <h4 style="margin-bottom: 16PX;">تسجيل خام</h4>
+                    <p>صوت مسجل في بيئة خارجية مع ضجيج وهواء</p>
+                </div>
+                <audio controls>
+                    <source src="audio/5.mp3" type="audio/mpeg">
+                    متصفحك لا يدعم مشغل الصوت.
+                </audio>
+            </div>
+
+            <div class="audio-card enhanced">
+                <div class="audio-tag">AI Enhanced</div>
+                <div class="audio-info">
+                    <i class="fas fa-magic"></i>
+                    <h4 style="margin-bottom: 16PX;">صوت معالج ذكياً</h4>
+                    <p>تم عزل الضجيج وتحسين جودة الترددات</p>
+                </div>
+                <audio controls>
+                    <source src="audio/6.mp3" type="audio/mpeg">
+                    متصفحك لا يدعم مشغل الصوت.
+                </audio>
+            </div>
+        </div>
+    </section>
+    <!-- end audio-section container -->
+
+
+
+    <!-- startai-voice-library-vertical-->
+    <section class="ai-voice-library-vertical">
+        <div class="library-container-wide">
+            <h2 class="library-main-title-text" style="margin-bottom: 22px;">نماذج التوليد الصوتي الذكي</h2>
+            <p class="library-main-subtitle-text">استعراض لقدرة الـ AI على محاكاة اللغات ونبرات الصوت المختلفة</p>
+
+            <div class="library-vertical-stack">
+
+                <div class="voice-wide-item">
+                    <div class="voice-content-flex">
+                        <div class="voice-left-meta">
+                            <div class="lang-label">AR</div>
+                            <h4>التعليق العربي الاحترافي</h4>
+                            <p>نبرة فصيحة ومخارج حروف دقيقة مناسبة للمحتوى التعليمي والتقني.</p>
+                        </div>
+                        <div class="voice-right-player">
+                            <audio controls class="custom-audio-ui">
+                                <source src="audio/3.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="voice-wide-item ">
+                    <div class="voice-content-flex">
+                        <div class="voice-left-meta">
+                            <div class="lang-label">EN</div>
+                            <h4>English AI Voiceover</h4>
+                            <p>أداء صوتي عالمي يظهر دقة الذكاء الاصطناعي في نطق المصطلحات الأجنبية.</p>
+                        </div>
+                        <div class="voice-right-player">
+                            <audio controls class="custom-audio-ui">
+                                <source src="audio/2.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="voice-wide-item">
+                    <div class="voice-content-flex">
+                        <div class="voice-left-meta">
+                            <div class="lang-label">FR</div>
+                            <h4>Voix Française AI</h4>
+                            <p>نموذج يوضح مرونة أدوات التوليد في التعامل مع اللغات اللاتينية بنعومة.</p>
+                        </div>
+                        <div class="voice-right-player">
+                            <audio controls class="custom-audio-ui">
+                                <source src="audio/1.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+                <div class="voice-wide-item">
+                    <div class="voice-content-flex">
+                        <div class="voice-left-meta">
+                            <div class="lang-label">🎹 AI</div>
+                            <h4>توليد الموسيقى الخلفية (AI Music Generation)</h4>
+                            <p>مابتكار ألحان متناغمة تقنياً لتناسب الخلفيات الإعلانية والمحتوى الرقمي.</p>
+                        </div>
+                        <div class="voice-right-player">
+                            <audio controls class="custom-audio-ui">
+                                <source src="audio/4.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end ai-voice-library-vertical -->
+
+    <!-- start ai-audio-features -->
+
+    <section class="ai-audio-features">
+        <div class="features-container">
+            <h2 class="section-title">لماذا تختار تقنياتنا الصوتية؟</h2>
+
+            <div class="audio-features-grid">
+                <div class="audio-feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <h4>نقاء فائق للترددات</h4>
+                    <p>نستخدم خوارزميات متطورة تضمن خلو الصوت من الضجيج الرقمي وبمعدل بت عالٍ.</p>
+                </div>
+
+                <div class="audio-feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h4>محاكاة المشاعر البشرية</h4>
+                    <p>الأصوات لدينا ليست روتينية؛ فهي تحاكي نبرات الفرح، الحزن، والتأكيد بدقة.</p>
+                </div>
+
+                <div class="audio-feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h4>دعم اللهجات المحلية</h4>
+                    <p>توليد محتوى صوتي باللغة العربية الفصحى ومختلف اللهجات الإقليمية بطلاقة.</p>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <!-- end ai-audio-features -->
+
+
+    <!-- start ai-workflow -->
+    <section class="ai-workflow">
+        <div class="workflow-container">
+            <h2 class="section-title">كيف تبدأ توليد صوتك الذكي؟</h2>
+
+            <div class="workflow-list">
+                <div class="step-wide-card">
+                    <div class="step-content">
+                        <span class="step-num">01</span>
+                        <div class="step-text">
+                            <h4>أدخل النص المراد تحويله</h4>
+                            <p>قم بكتابة النص في المربع المخصص، ونظامنا سيتولى معالجة اللغة بدقة.</p>
+                            <textarea placeholder="اكتب النص هنا..."></textarea>
+                        </div>
+                    </div>
+                    <div class="step-icon-box"><i class="fas fa-file-signature"></i></div>
+                </div>
+
+                <div class="step-wide-card">
+                    <div class="step-content">
+                        <span class="step-num">02</span>
+                        <div class="step-text">
+                            <h4>تخصيص نبرة المعلق</h4>
+                            <p>اختر من بين مئات الأصوات البشرية وقم بتعديل الإعدادات المطلوبة.</p>
+                            <select>
+                                <option>أحمد - صوت إخباري رزين</option>
+                                <option>سارة - صوت هادئ للمقاطع التعليمية</option>
+                                <option>ليلى - لهجة خليجية احترافية</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="step-icon-box"><i class="fas fa-sliders-h"></i></div>
+                </div>
+
+                <div class="step-wide-card">
+                    <div class="step-content">
+                        <span class="step-num">03</span>
+                        <div class="step-text">
+                            <h4>المعالجة والتحميل الفوري</h4>
+                            <p>بضغطة زر، سيتم توليد الصوت بجودة استوديو احترافية وجاهز للاستخدام.</p>
+                            <button class="generate-btn">
+                                <i class="fas fa-magic"></i> توليد الصوت الآن
+                            </button>
+                            <audio controls>
+                                <source src="result-audio.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>
+                    <div class="step-icon-box"><i class="fas fa-cloud-download-alt"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- end ai-workflow -->
+
+
+
+
+    <!-- start "navigation-container -->
+
+    <div class="navigation-container">
+
+        <a href="video.html" class="ai-btn">
+            <span>رؤية نتائج توليد الفيديو</span>
+            <i class="fas fa-arrow-left"></i> </a>
+    </div>
+
+    <!-- end navigation-container -->
+
+
+
+
+    <!-- start footer section -->
+    <div class="section-divider"></div>
+    <footer>
+        <div class="container">
+
+            <div class="section">
+                <h2>نبذة عن AI Vision</h2>
+                <p>
+                    AI Vision منصة تعليمية متخصصة في تسليط الضوء على تقنيات
+                    الذكاء الاصطناعي التوليدي وتطبيقاتها العملية في تطوير
+                    المحتوى الرقمي والوسائط المتعددة، مثل الصور والفيديو والصوت والنصوص.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>أهم الأقسام</h2>
+                <ul>
+                    <li><a href="images.html">توليد الصور الفنية</a></li>
+                    <li><a href="work ai.html">هندسة الأوامر النصية</a></li>
+                    <li><a href="audio.html">إنتاج التعليق الصوتي الذكي</a></li>
+                    <li><a href="video.html">صناعة الفيديو التوليدي</a></li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>النشرة البريدية</h2>
+                <div class="letter">
+                    <form>
+                        <input type="text" placeholder="الرجاء إدخال الاسم">
+                        <input type="email" placeholder="الرجاء إدخال البريد الإلكتروني">
+                        <input type="submit" value="إرسال البيانات">
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="hr-footer">
+
+        <div class="copyright">
+            <p>© 2026 AI Vision - كافة الحقوق محفوظة</p>
+        </div>
+    </footer>
+    <script
+        type="text/javascript">window.$crisp = []; window.CRISP_WEBSITE_ID = "e5c870cb-0be0-4b39-8439-6abf3558be0a"; (function () { d = document; s = d.createElement("script"); s.src = "https://client.crisp.chat/l.js"; s.async = 1; d.getElementsByTagName("head")[0].appendChild(s); })();</script>
+    <script src="js/script.js"></script>
+    <script src="js/java .js"></script>
+</body>
+
+</html>

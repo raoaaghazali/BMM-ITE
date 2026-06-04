@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Vision</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="CSS/normalizs.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="icon" href="imges/icon.png">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"> <img src="imges/logo.png" alt="AI Vision">
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="mainNav">
+
+                <ul id="ul-mobile">
+                    <li><a class="active" href="index.html"><i class="fa-solid fa-house-chimney"></i> الرئيسية</a></li>
+                    <li><a href="AI.html"><i class="fas fa-brain"></i> التعريف بال AI</a></li>
+                    <li><a href="work ai.html"><i class="fa-solid fa-gears"></i> آلية عملAI</a></li>
+                    <li><a href="images.html"><i class="fas fa-image"></i> الصور</a></li>
+                    <li><a href="audio.html"><i class="fas fa-headphones"></i> الصوت</a></li>
+                    <li><a href="video.html"><i class="fas fa-video"></i> فيديوهات</a></li>
+
+                    <li><a href="gallery.html"><i class="fas fa-lightbulb"></i> أمثلة</a></li>
+                </ul>
+            </nav>
+            <div class="social">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+                <a href="#"><i class="fa-brands fa-discord"></i></a>
+
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+
+                <a href="#"><i class="fa-solid fa-microchip"></i></a>
+            </div>
+        </div>
+    </header>
+    <main class="video-dashboard">
+
+        <section class="video-display-area">
+
+            <div class="main-player-wrapper">
+                <video id="activeVideo" controls preload="metadata">
+                    <source id="activeVideoSource" src="audio/فيديو تعريفي بالموقع.mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو.
+                </video>
+            </div>
+
+            <div class="video-info">
+                <h1 id="activeTitle">فيديو تعريفي بالموقع</h1>
+                <p id="activeDescription">
+                    استكشف كيف تعمل منصتنا على دمج تقنيات الذكاء الاصطناعي في متناول يدك.
+                </p>
+            </div>
+
+        </section>
+
+        <aside class="video-sidebar">
+
+            <div class="sidebar-block">
+                <h3>اختر الفيديو</h3>
+
+                <div class="video-list">
+                    <div class="video-item active"
+                        onclick="switchVideo('audio/فيديو تعريفي بالموقع.mp4', 'فيديو تعريفي بالموقع', 'استكشف كيف تعمل منصتنا على دمج تقنيات الذكاء الاصطناعي في متناول يدك.', this)">
+                        <div class="status-dot"></div>
+                        <span>المقدمة التعريفية</span>
+                    </div>
+
+                    <div class="video-item"
+                        onclick="switchVideo('audio/الفيديو التعريفي للذكاء الصنعي التوليدي.mp4', 'الذكاء الاصطناعي التوليدي GenAI', 'فيديو يشرح مفهوم الذكاء الاصطناعي التوليدي وتطبيقاته في الصور والصوت والفيديو.', this)">
+                        <div class="status-dot"></div>
+                        <span>ما هو GenAI؟</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-block">
+                <h3>النص التفاعلي <small>(AI Transcript)</small></h3>
+
+                <div class="transcript-box">
+                    <p class="t-line active">أهلاً بكم في عالم المستقبل.</p>
+                    <p class="t-line">نتعرف اليوم على قوة الذكاء الاصطناعي التوليدي.</p>
+                    <p class="t-line">هذا النص يتم توليده وتحليله برمجياً.</p>
+                </div>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <div class="navigation-container">
+
+        <a href="gallery.html" class="ai-btn">
+            <span> معرض الإبداع الذكي</span>
+            <i class="fas fa-arrow-left"></i>
+        </a>
+    </div>
+
+    <!-- start footer section -->
+    <div class="section-divider"></div>
+    <footer>
+        <div class="container">
+
+            <div class="section">
+                <h2>نبذة عن AI Vision</h2>
+                <p>
+                    AI Vision منصة تعليمية متخصصة في تسليط الضوء على تقنيات
+                    الذكاء الاصطناعي التوليدي وتطبيقاتها العملية في تطوير
+                    المحتوى الرقمي والوسائط المتعددة، مثل الصور والفيديو والصوت والنصوص.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>أهم الأقسام</h2>
+                <ul>
+                    <li><a href="images.html">توليد الصور الفنية</a></li>
+                    <li><a href="work ai.html">هندسة الأوامر النصية</a></li>
+                    <li><a href="audio.html">إنتاج التعليق الصوتي الذكي</a></li>
+                    <li><a href="video.html">صناعة الفيديو التوليدي</a></li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>النشرة البريدية</h2>
+                <div class="letter">
+                    <form>
+                        <input type="text" placeholder="الرجاء إدخال الاسم">
+                        <input type="email" placeholder="الرجاء إدخال البريد الإلكتروني">
+                        <input type="submit" value="إرسال البيانات">
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="hr-footer">
+
+        <div class="copyright">
+            <p>© 2026 AI Vision - كافة الحقوق محفوظة</p>
+        </div>
+    </footer>
+    <script
+        type="text/javascript">window.$crisp = []; window.CRISP_WEBSITE_ID = "e5c870cb-0be0-4b39-8439-6abf3558be0a"; (function () { d = document; s = d.createElement("script"); s.src = "https://client.crisp.chat/l.js"; s.async = 1; d.getElementsByTagName("head")[0].appendChild(s); })();</script>
+    <script src="js/script.js"></script>
+    <script src="js/java .js"></script>
+</body>
+
+</html>

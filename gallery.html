@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gallrey</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="CSS/normalizs.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="icon" href="imges/icon.png">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo"> <img src="imges/logo.png" alt="AI Vision">
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav id="mainNav">
+
+                <ul id="ul-mobile">
+                    <li><a class="active" href="index.html"><i class="fa-solid fa-house-chimney"></i> الرئيسية</a></li>
+                    <li><a href="AI.html"><i class="fas fa-brain"></i> التعريف بال AI</a></li>
+                    <li><a href="work ai.html"><i class="fa-solid fa-gears"></i> آلية عملAI</a></li>
+                    <li><a href="images.html"><i class="fas fa-image"></i> الصور</a></li>
+                    <li><a href="audio.html"><i class="fas fa-headphones"></i> الصوت</a></li>
+                    <li><a href="video.html"><i class="fas fa-video"></i> فيديوهات</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-lightbulb"></i> أمثلة</a></li>
+                </ul>
+            </nav>
+            <div class="social">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+                <a href="#"><i class="fa-brands fa-discord"></i></a>
+
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+
+                <a href="#"><i class="fa-solid fa-microchip"></i></a>
+
+            </div>
+        </div>
+    </header>
+    <main class="showcase-container">
+        <h1 class="page-title" style="color: #1E73BE; text-shadow: #1E73BE;">معرض الإبداع الذكي</h1>
+
+        <section class="gallery-section">
+            <div class="section-header">
+                <i class="fas fa-image" style="color: white;"></i>
+                <h2 style="color: white;">إبداعات الصور</h2>
+            </div>
+            <div class="grid-4-cols">
+                <div class="glass-card">
+                    <div class="img-box"><img src="imges/8.webp" alt="Video Gen"></div>
+                    <div class="card-body">
+                        <span class="tag" style="color: white;">توليد الفيديو</span>
+                        <p>شريط سينمائي رقمي يتدفق عبر فضاء سيبراني يعرض عوالم خيالية.</p>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <div class="img-box"><img src="imges/back.webp" alt="Audio Gen"></div>
+                    <div class="card-body">
+                        <span class="tag" style="color:white;">المعالجة الصوتية</span>
+                        <p>دماغ اصطناعي يحلل النوتات الموسيقية ويحولها لألحان رقمية.</p>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <div class="img-box"><img src="imges/10.webp" alt="Art Gen"></div>
+                    <div class="card-body">
+                        <span class="tag" style="color:white;">الفن الرقمي</span>
+                        <p>يد روبوتية تمسك ريشة فنان لترسم مشهداً كونياً على لوحة هولوغرافية.</p>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <div class="img-box"><img src="imges/22.webp" alt="Fantasy Gen"></div>
+                    <div class="card-body">
+                        <span class="tag" style="color:whitesmoke;">الفن الخيالي</span>
+                        <p>مشهد أسطوري لتنين ذهبي يشرب من بحيرة مسحورة وانعكاسات ضوئية ساحرة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="section-header">
+                <i class="fa-solid fa-microphone-lines" style="color: white;"></i>
+                <h2 style="color: white;">نماذج الصوتيات</h2>
+            </div>
+            <div class="grid-2-cols">
+                <div class="glass-card audio-card">
+                    <div class="card-body">
+                        <h4>توليد الموسيقى</h4>
+                        <p>موسيقى خلفية هادئة تم تأليفها بالذكاء الاصطناعي.</p>
+                        <audio controls src="audio/4.mp3"></audio>
+                    </div>
+                </div>
+                <div class="glass-card audio-card">
+                    <div class="card-body">
+                        <h4>تحويل النص لصوت</h4>
+                        <p>عينة لصوت بشري واقعي بمخارج حروف عربية دقيقة.</p>
+                        <audio controls src="audio/3.mp3"></audio>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="section-header">
+                <i class="fas fa-play-circle" style="color: white;"></i>
+                <h2 style="color: white;">العروض المرئية</h2>
+            </div>
+            <div class="grid-2-cols">
+                <div class="glass-card">
+                    <video controls src="audio/فيديو تعريفي بالموقع.mp4" poster="thumb1.jpg"></video>
+                    <div class="card-body">
+                        <h4>عن الموقع</h4>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <video controls src="audio/الفيديو التعريفي للذكاء الصنعي التوليدي.mp4" poster="thumb2.jpg"></video>
+                    <div class="card-body">
+                        <h4>الذكاء التوليدي</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="navigation-container">
+
+        <a href="index.html" class="ai-btn">
+            <span>العودة الى الرئيسية</span>
+            <i class="fas fa-arrow-left"></i> </a>
+    </div>
+    <div class="section-divider"></div>
+    <footer>
+        <div class="container">
+
+            <div class="section">
+                <h2>نبذة عن AI Vision</h2>
+                <p>
+                    AI Vision منصة تعليمية متخصصة في تسليط الضوء على تقنيات
+                    الذكاء الاصطناعي التوليدي وتطبيقاتها العملية في تطوير
+                    المحتوى الرقمي والوسائط المتعددة، مثل الصور والفيديو والصوت والنصوص.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>أهم الأقسام</h2>
+                <ul>
+                    <li><a href="images.html">توليد الصور الفنية</a></li>
+                    <li><a href="work ai.html">هندسة الأوامر النصية</a></li>
+                    <li><a href="audio.html">إنتاج التعليق الصوتي الذكي</a></li>
+                    <li><a href="video.html">صناعة الفيديو التوليدي</a></li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>النشرة البريدية</h2>
+                <div class="letter">
+                    <form>
+                        <input type="text" placeholder="الرجاء إدخال الاسم">
+                        <input type="email" placeholder="الرجاء إدخال البريد الإلكتروني">
+                        <input type="submit" value="إرسال البيانات">
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="hr-footer">
+
+        <div class="copyright">
+            <p>© 2026 AI Vision - كافة الحقوق محفوظة</p>
+        </div>
+    </footer>
+    <script
+        type="text/javascript">window.$crisp = []; window.CRISP_WEBSITE_ID = "e5c870cb-0be0-4b39-8439-6abf3558be0a"; (function () { d = document; s = d.createElement("script"); s.src = "https://client.crisp.chat/l.js"; s.async = 1; d.getElementsByTagName("head")[0].appendChild(s); })();</script>
+    <script src="js/script.js"></script>
+    <script src="js/java .js"></script>
+</body>
+
+</html>
